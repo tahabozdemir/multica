@@ -314,5 +314,61 @@
     "toast_completed": "\"{{name}}\" foi concluído",
     "notice": "Este projeto está arquivado. Ele fica oculto nas listas e seletores de projetos e não aceita novas tarefas; suas tarefas continuam visíveis e editáveis.",
     "prop_label": "Arquivado"
+  },
+  "local_changes": {
+    "agent_branch_button": "Ver alterações da branch",
+    "working_copy_button": "Ver alterações sem commit",
+    "agent_branch_title": "Alterações da branch",
+    "working_copy_title": "Alterações sem commit",
+    "refresh": "Atualizar",
+    "loading": "Carregando alterações",
+    "files_count_one": "{{count}} arquivo",
+    "files_count_other": "{{count}} arquivos",
+    "empty_working_copy": "Nenhuma alteração sem commit.",
+    "empty_branch": "Esta branch não altera nenhum arquivo.",
+    "carried_over_note": "Inclui seu próprio trabalho sem commit que foi mantido entre as execuções.",
+    "truncated": "Algumas alterações são grandes demais para exibir.",
+    "file_truncated": "O restante deste arquivo é grande demais para exibir.",
+    "binary": "Binário",
+    "commits": "Commits",
+    "commit_origin": {
+      "baseline": "Ponto de partida",
+      "carried_over": "Seu trabalho"
+    },
+    "status": {
+      "added": "Adicionado",
+      "deleted": "Excluído",
+      "modified": "Modificado",
+      "renamed": "Renomeado",
+      "copied": "Copiado",
+      "untracked": "Novo"
+    },
+    "error": {
+      "not_found": "Esta pasta não existe mais neste computador.",
+      "not_a_repo": "Esta pasta não está em um repositório git.",
+      "no_commits": "O repositório ainda não tem commits.",
+      "branch_not_found": "Esta branch não está no repositório da pasta. Ela pode ter sido mesclada e excluída.",
+      "git_unavailable": "O git não foi encontrado neste computador.",
+      "unsupported": "Disponível no app Desktop.",
+      "generic": "Não foi possível ler as alterações."
+    },
+    "layout_label": "Layout do diff",
+    "layout_unified": "Unificado",
+    "layout_split": "Lado a lado",
+    "live": "Ao vivo",
+    "live_hint": "Atualiza enquanto o agente trabalha",
+    "viewed": "Visto",
+    "viewed_progress": "{{viewed}} de {{total}} vistos",
+    "files_label": "Arquivos alterados",
+    "show_full_file": "Mostrar arquivo completo",
+    "show_changes_only": "Mostrar só as alterações",
+    "open_in": "Abrir em",
+    "open_xcode": "Abrir no Xcode",
+    "open_vscode": "Abrir no VS Code",
+    "open_finder": "Mostrar no Finder",
+    "open_failed": "Não foi possível abrir o arquivo.",
+    "all_changes": "Todas as alterações",
+    "in_default": "Em {{branch}}",
+    "merged_into": "Tudo nesta branch já está em {{branch}}."
   }
 }
